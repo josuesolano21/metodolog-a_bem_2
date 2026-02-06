@@ -1,0 +1,71 @@
+/* =========================
+   BLOQUES PRINCIPALES
+   Cada bloque representa un espacio de la casa
+   ========================= */
+
+/* Bloque: kitchen (cocina) */
+.kitchen {
+  background-color: #ffe5b4; /* Color de fondo para identificar la cocina */
+  padding: 15px;            /* Espacio interno */
+  margin-bottom: 15px;      /* Separación con otros bloques */
+}
+
+/* Bloque: bedroom (habitación) */
+.bedroom {
+  background-color: #e0f7fa; /* Color de fondo de la habitación */
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+/* Bloque: livingroom (sala) */
+.livingroom {
+  background-color: #e8f5e9; /* Color de fondo de la sala */
+  padding: 15px;
+}
+
+
+/* =========================
+   ELEMENTOS
+   Los elementos pertenecen a un bloque específico
+   ========================= */
+
+/* Elementos de la cocina */
+.kitchen__item {
+  margin: 5px 0;       /* Espaciado entre elementos */
+  font-weight: bold;  /* Resalta los ítems */
+}
+
+/* Elementos de la habitación */
+.bedroom__item {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+/* Elementos de la sala */
+.livingroom__item {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+
+/* =========================
+   MODIFICADORES
+   Cambian apariencia o estado de un elemento
+   ========================= */
+
+/* Modificador: elemento frágil en la cocina */
+.kitchen__item--fragile {
+  color: red; /* Indica que el objeto es delicado */
+}
+
+/* Modificador: cama grande en la habitación */
+.bedroom__item--big {
+  font-size: 18px; /* Tamaño mayor para destacar */
+  color: purple;
+}
+
+/* Modificador: elemento nuevo en la sala */
+.livingroom__item--new {
+  text-decoration: underline; /* Marca visual de novedad */
+  color: green;
+}
